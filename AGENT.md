@@ -62,3 +62,4 @@ This project is a modern web application built with **React 19**, **Vite**, and 
 - Fix the script and test it again until the code is working as expected.
 - As an agent, you have permission to create tools that would help you to make your job easier. Agents can create tools if it's necessary. These tools should be placed in the `tools` folder.
 - For further directives agents should refer to the `AGENT.md` file.
+- Whenever a given directive is about changing or creating the UI, agents fist check the `https://ui.shadcn.com/docs/components` to see if the component is already available. If the component is not available, agents should create a new component using the shadcn/ui CLI. 

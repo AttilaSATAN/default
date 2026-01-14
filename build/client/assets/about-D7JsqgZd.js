@@ -1,0 +1,1 @@
+import{w as t,p as o}from"./chunk-EPOLDU6W-3cyQnTRl.js";const e=t(function(){return o.jsx("main",{className:"flex flex-col gap-16 max-w-1 ",children:o.jsx("h1",{children:"ABOUT"})})});export{e as default};

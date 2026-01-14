@@ -1,0 +1,1 @@
+import{w as e,p as n}from"./chunk-EPOLDU6W-3cyQnTRl.js";function o({}){return[{title:"Garson"},{name:"description",content:"Gayrimenkulden daha fazla kazan!"}]}const r=e(function(){return n.jsx("main",{className:"flex flex-col gap-16 max-w-1 ",children:n.jsx("h1",{children:"HELLO"})})});export{r as default,o as meta};
