@@ -17,12 +17,15 @@ type Pages = {
   "/about": {
     params: {};
   };
+  "/form": {
+    params: {};
+  };
 };
 
 type RouteFiles = {
   "root.tsx": {
     id: "root";
-    page: "/" | "/about";
+    page: "/" | "/about" | "/form";
   };
   "./routes/home.tsx": {
     id: "routes/home";
@@ -32,10 +35,15 @@ type RouteFiles = {
     id: "routes/about";
     page: "/about";
   };
+  "./routes/form.tsx": {
+    id: "routes/form";
+    page: "/form";
+  };
 };
 
 type RouteModules = {
   "root": typeof import("./src/root.tsx");
   "routes/home": typeof import("./src/./routes/home.tsx");
   "routes/about": typeof import("./src/./routes/about.tsx");
+  "routes/form": typeof import("./src/./routes/form.tsx");
 };

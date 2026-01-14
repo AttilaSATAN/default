@@ -4,5 +4,6 @@ export default [
 
     index("./routes/home.tsx"),
     route('/about', "./routes/about.tsx"),
+    route('/form', "./routes/form.tsx"),
 
 ] satisfies RouteConfig;
